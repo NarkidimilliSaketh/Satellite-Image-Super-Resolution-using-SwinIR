@@ -69,3 +69,7 @@ This will launch the Web UI at `http://localhost:8501`.
 
 ---
 *Developed using Python • PyTorch • OpenCV • Streamlit • Plotly*
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/a779504b-5c5b-46e6-ba40-7e7cc5059188" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/77b3dfb4-afeb-4b81-a146-aa29095ea090" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/41f303b0-89eb-4088-bb83-3c64ab896bc4" />
+
