@@ -1,0 +1,24 @@
+# Virtual environment
+venv/
+
+# Datasets
+dataset/
+data/
+
+# Python cache files
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Debug output
+debug_output/
+
+# Temporary generated PDF reports and images
+temp_report.pdf
+temp_batch_report.pdf
+test.pdf
+temp_lr.jpg
+
+# OS generated files
+.DS_Store
+Thumbs.db
